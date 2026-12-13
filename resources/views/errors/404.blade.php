@@ -1,0 +1,5 @@
+@extends('errors.layout')
+@section('title', 'Page introuvable')
+@section('code', '404')
+@section('heading', 'Oups, cette page n’existe pas')
+@section('message', 'Le lien est peut-être ancien ou le produit n’est plus proposé. Découvrez nos gâteaux depuis l’accueil ou demandez-nous directement sur WhatsApp.')

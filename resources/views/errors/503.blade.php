@@ -1,0 +1,5 @@
+@extends('errors.layout')
+@section('title', 'Maintenance')
+@section('code', '503')
+@section('heading', 'Nous revenons très vite')
+@section('message', 'Le site est en cours de mise à jour. En attendant, vous pouvez commander directement sur WhatsApp.')

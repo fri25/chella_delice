@@ -1,0 +1,5 @@
+@extends('errors.layout')
+@section('title', 'Page expirée')
+@section('code', '419')
+@section('heading', 'La page a expiré')
+@section('message', 'Pour votre sécurité, le formulaire a expiré. Revenez en arrière, actualisez la page puis réessayez.')

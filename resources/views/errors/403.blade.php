@@ -1,0 +1,5 @@
+@extends('errors.layout')
+@section('title', 'Accès refusé')
+@section('code', '403')
+@section('heading', 'Accès refusé')
+@section('message', 'Vous n’avez pas accès à cette page.')

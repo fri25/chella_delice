@@ -1,0 +1,56 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+/* Uniquement les vues du site public : les vues du back-office ont leur propre thème. */
+@source '../views';
+@source not '../views/filament';
+@source not '../views/admin';
+
+/*
+| Jetons de design provisoires — à ajuster après validation de la maquette
+| et réception du logo (charte des Délices De Chella).
+| Polices système uniquement : aucun téléchargement, rapide en 3G.
+*/
+@theme {
+    --font-sans: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    --font-display: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, 'Times New Roman', serif;
+
+    /* Palette « soleil » : orange brûlé (actions), jaune (fonds forts), crème (fonds doux). */
+    --color-brand-50: #fff7ea;
+    --color-brand-100: #feecc9;
+    --color-brand-200: #fbd48e;
+    --color-brand-300: #f6b955;
+    --color-brand-500: #d9771f;
+    --color-brand-600: #b0561a; /* blanc sur ce fond : contraste ≈ 5:1 */
+    --color-brand-700: #8f4413;
+    --color-brand-800: #6f3510;
+    --color-sun: #f7c948;
+    --color-sun-soft: #fde58a;
+    --color-sand: #f6ecd6;
+    --color-leaf: #4f8a3a;
+    --color-cream: #fdf8ec;
+    --color-cocoa: #2f2118;
+    --color-caramel: #c8873a;
+}
+
+@layer base {
+    html {
+        -webkit-tap-highlight-color: transparent;
+    }
+
+    h1, h2, h3 {
+        text-wrap: balance;
+    }
+}
+
+[x-cloak] {
+    display: none !important;
+}
+
+/* Masque la barre de défilement des carrousels horizontaux, sans gêner le défilement. */
+.no-scrollbar {
+    scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}

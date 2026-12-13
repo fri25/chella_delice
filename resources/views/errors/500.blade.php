@@ -1,0 +1,5 @@
+@extends('errors.layout')
+@section('title', 'Erreur')
+@section('code', '500')
+@section('heading', 'Un petit souci de notre côté')
+@section('message', 'Une erreur inattendue est survenue. Réessayez dans un instant ; si le problème continue, écrivez-nous sur WhatsApp pour passer commande.')
